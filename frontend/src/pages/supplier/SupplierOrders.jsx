@@ -7,7 +7,7 @@ const SupplierOrders = () => {
 
   // FETCH ALL ORDERS
   const fetchOrders = () => {
-    fetch("http://localhost:5000/api/orders/all")
+    fetch("https://milksupply-backend.onrender.com/api/orders/all")
       .then((res) => res.json())
       .then((data) => setOrders(data.orders || []));
   };
@@ -22,7 +22,7 @@ const SupplierOrders = () => {
     if (!confirmAction) return;
 
     const res = await fetch(
-      `http://localhost:5000/api/orders/update-status/${orderId}`,
+      `https://milksupply-backend.onrender.com/api/orders/update-status/${orderId}`,
       {
         method: "PUT",
         headers: { "Content-Type": "application/json" },

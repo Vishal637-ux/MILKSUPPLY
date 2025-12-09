@@ -124,7 +124,7 @@ const DeliveryTracking = () => {
     const fetchData = async () => {
       try {
         const res = await axios.get(
-          `http://localhost:5000/api/delivery/status/${customerId}`
+          `https://milksupply-backend.onrender.com/api/delivery/status/${customerId}`
         );
         setDelivery(res.data);
       } catch (err) {

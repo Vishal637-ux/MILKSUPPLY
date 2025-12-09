@@ -43,7 +43,7 @@ const Payment = () => {
 
       // Use correct backend route for MULTIPLE orders
       const res = await fetch(
-        "http://localhost:5000/api/orders/create-multiple",
+        "https://milksupply-backend.onrender.com/api/orders/create-multiple",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

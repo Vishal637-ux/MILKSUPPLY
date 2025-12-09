@@ -19,7 +19,7 @@ const Subscriptions = () => {
 
     const fetchSubscription = async () => {
       const res = await fetch(
-        `http://localhost:5000/api/subscriptions/user/${userId}`
+        `https://milksupply-backend.onrender.com/api/subscriptions/user/${userId}`
       );
       const data = await res.json();
 
@@ -51,7 +51,7 @@ const Subscriptions = () => {
           : ["1", "10", "20"],
     };
 
-    const res = await fetch("http://localhost:5000/api/subscriptions/create", {
+    const res = await fetch("https://milksupply-backend.onrender.com/api/subscriptions/create", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(subscriptionData),

@@ -8,7 +8,7 @@ const AdminProducts = () => {
   const token = localStorage.getItem("adminToken");
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/admin/products", {
+    fetch("https://milksupply-backend.onrender.com/api/admin/products", {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((r) => r.json())
@@ -17,7 +17,7 @@ const AdminProducts = () => {
 
   const remove = async (id) => {
     if (!confirm("Delete product?")) return;
-    await fetch(`http://localhost:5000/api/admin/products/${id}`, {
+    await fetch(`https://milksupply-backend.onrender.com/api/admin/products/${id}`, {
       method: "DELETE",
       headers: { Authorization: `Bearer ${token}` },
     });

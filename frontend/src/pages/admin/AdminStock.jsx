@@ -8,7 +8,7 @@ const AdminStock = () => {
   const token = localStorage.getItem("adminToken");
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/admin/orders", {
+    fetch("https://milksupply-backend.onrender.com/api/admin/orders", {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((r) => r.json())
@@ -16,7 +16,7 @@ const AdminStock = () => {
   }, []);
 
   const updateStatus = async (id, status) => {
-    await fetch(`http://localhost:5000/api/admin/orders/${id}`, {
+    await fetch(`https://milksupply-backend.onrender.com/api/admin/orders/${id}`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",
@@ -25,7 +25,7 @@ const AdminStock = () => {
       body: JSON.stringify({ status }),
     });
     // reload
-    const res = await fetch("http://localhost:5000/api/admin/orders", {
+    const res = await fetch("https://milksupply-backend.onrender.com/api/admin/orders", {
       headers: { Authorization: `Bearer ${token}` },
     });
     const data = await res.json();

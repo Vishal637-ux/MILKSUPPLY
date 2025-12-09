@@ -98,7 +98,7 @@ const AddStock = () => {
       liters: Number(liters),
     };
 
-    const res = await fetch("http://localhost:5000/api/stock/add", {
+    const res = await fetch("https://milksupply-backend.onrender.com/api/stock/add", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(stockData),

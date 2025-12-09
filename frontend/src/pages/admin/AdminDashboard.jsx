@@ -23,7 +23,7 @@ const AdminDashboard = () => {
       try {
         const token = localStorage.getItem("token");
 
-        const res = await fetch("http://localhost:5000/api/admin/stats", {
+        const res = await fetch("https://milksupply-backend.onrender.com/api/admin/stats", {
           headers: { Authorization: `Bearer ${token}` },
         });
 

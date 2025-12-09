@@ -12,7 +12,7 @@ const CustomerOrders = () => {
   useEffect(() => {
     if (!userId) return;
 
-    fetch(`http://localhost:5000/api/orders/user/${userId}`)
+    fetch(`https://milksupply-backend.onrender.com/api/orders/user/${userId}`)
       .then((res) => res.json())
       .then((data) => setOrders(data.orders || []));
   }, [userId]);

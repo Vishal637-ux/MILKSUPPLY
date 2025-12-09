@@ -6,7 +6,7 @@ const ViewStock = () => {
   const [stock, setStock] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/stock/all")
+    fetch("https://milksupply-backend.onrender.com/api/stock/all")
       .then((res) => res.json())
       .then((data) => setStock(data.stock));
   }, []);

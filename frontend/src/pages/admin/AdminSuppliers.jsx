@@ -8,7 +8,7 @@ const AdminSuppliers = () => {
   const token = localStorage.getItem("adminToken");
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/admin/suppliers", {
+    fetch("https://milksupply-backend.onrender.com/api/admin/suppliers", {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((r) => r.json())
